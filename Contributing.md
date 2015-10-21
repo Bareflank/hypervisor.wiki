@@ -1,6 +1,6 @@
 ### Forking
 
-Before you can contribute to a QtMark Library, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing:
+Before you can contribute, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing:
 
 https://help.github.com/articles/fork-a-repo <br>
 https://help.github.com/articles/using-pull-requests
