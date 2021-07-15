@@ -2,7 +2,7 @@
 
 The goal of this effort is to implement KVM support in MicroV. For more information on KVM, please see the [following](https://www.kernel.org/doc/Documentation/virtual/kvm/api.txt).
 
-![MicroV](https://ibb.co/VQYGFHp)
+![MicroV](https://i.ibb.co/yYFCzhB/Screenshot-2021-07-15-110321.png)
 
 # High Level Components
 
