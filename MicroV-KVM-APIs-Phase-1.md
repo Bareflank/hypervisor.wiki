@@ -33,9 +33,6 @@ KVM_GET_SREGS                     | Required | Easy       | Small  | Not Started
 KVM_SET_SREGS                     | Required | Easy       | Small  | Not Started
 KVM_TRANSLATE                     | No       | N/A        | N/A    | N/A
 KVM_INTERRUPT                     | Required | Meduim     | Medium | Not Started
-KVM_INTERRUPT_SET                 | Required | Easy       | Easy   | Not Started
-KVM_INTERRUPT_UNSET               | Required | Easy       | Easy   | Not Started
-KVM_INTERRUPT_SET_LEVEL           | Required | Easy       | Easy   | Not Started
 KVM_GET_MSRS                      | Required | Easy       | Small  | 
 KVM_SET_MSRS                      | Required | Easy       | Small  | Not Started
 KVM_SET_CPUID                     | Maybe    | Medium     | Medium | Not Started
